@@ -1,0 +1,104 @@
+{
+  "name": "hiivmind-marketplace",
+  "owner": {
+    "name": "hiivmind"
+  },
+  "repository": "https://github.com/hiivmind/hiivmind-marketplace",
+  "metadata": {
+    "description": "Unified marketplace for all hiivmind documentation corpus plugins",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "hiivmind-corpus-polars",
+      "source": "./hiivmind-corpus-data/hiivmind-corpus-polars",
+      "description": "Always-current Polars documentation with intelligent navigation",
+      "version": "1.0.0",
+      "keywords": ["polars", "dataframe", "python", "rust"]
+    },
+    {
+      "name": "hiivmind-corpus-ibis",
+      "source": "./hiivmind-corpus-data/hiivmind-corpus-ibis",
+      "description": "Always-current Ibis documentation - portable dataframe expressions",
+      "version": "1.0.0",
+      "keywords": ["ibis", "dataframe", "sql", "duckdb"]
+    },
+    {
+      "name": "hiivmind-corpus-narwhals",
+      "source": "./hiivmind-corpus-data/hiivmind-corpus-narwhals",
+      "description": "Always-current Narwhals documentation - dataframe-agnostic code",
+      "version": "1.0.0",
+      "keywords": ["narwhals", "dataframe", "polars", "pandas"]
+    },
+    {
+      "name": "hiivmind-corpus-substrait",
+      "source": "./hiivmind-corpus-data/hiivmind-corpus-substrait",
+      "description": "Always-current Substrait documentation - cross-language query plans",
+      "version": "1.0.0",
+      "keywords": ["substrait", "query-plan", "sql", "arrow"]
+    },
+    {
+      "name": "hiivmind-corpus-claude-agent-sdk",
+      "source": "./hiivmind-corpus-claude/hiivmind-corpus-claude-agent-sdk",
+      "description": "Always-current Claude Agent SDK documentation",
+      "version": "1.0.0",
+      "keywords": ["claude", "agent", "sdk", "anthropic"]
+    },
+    {
+      "name": "hiivmind-corpus-github-docs",
+      "source": "./hiivmind-corpus-github/hiivmind-corpus-github-docs",
+      "description": "Always-current GitHub documentation - Actions, Copilot, REST API, GraphQL",
+      "version": "1.0.0",
+      "keywords": ["github", "actions", "copilot", "graphql"]
+    },
+    {
+      "name": "hiivmind-corpus-airtable",
+      "source": "./hiivmind-corpus-airtable",
+      "description": "Always-current Airtable documentation",
+      "version": "1.0.0",
+      "keywords": ["airtable", "database", "api"]
+    },
+    {
+      "name": "hiivmind-corpus-atproto",
+      "source": "./hiivmind-corpus-atproto",
+      "description": "Always-current AT Protocol documentation - Bluesky decentralized social",
+      "version": "1.0.0",
+      "keywords": ["atproto", "bluesky", "decentralized", "social"]
+    },
+    {
+      "name": "hiivmind-corpus-better-auth",
+      "source": "./hiivmind-corpus-better-auth",
+      "description": "Always-current Better Auth documentation",
+      "version": "1.0.0",
+      "keywords": ["better-auth", "authentication", "auth"]
+    },
+    {
+      "name": "hiivmind-corpus-clickhouse",
+      "source": "./hiivmind-corpus-clickhouse",
+      "description": "Always-current ClickHouse documentation - OLAP database",
+      "version": "1.0.0",
+      "keywords": ["clickhouse", "olap", "database", "analytics"]
+    },
+    {
+      "name": "hiivmind-corpus-expo",
+      "source": "./hiivmind-corpus-expo",
+      "description": "Always-current Expo documentation - React Native development",
+      "version": "1.0.0",
+      "keywords": ["expo", "react-native", "mobile", "ios", "android"]
+    },
+    {
+      "name": "hiivmind-corpus-flyio",
+      "source": "./hiivmind-corpus-flyio",
+      "description": "Always-current Fly.io documentation - edge deployment platform",
+      "version": "1.0.0",
+      "keywords": ["flyio", "deployment", "edge", "containers"]
+    },
+    {
+      "name": "hiivmind-corpus-sonatype",
+      "source": "./hiivmind-corpus-sonatype",
+      "description": "Always-current Sonatype Nexus documentation",
+      "version": "1.0.0",
+      "keywords": ["sonatype", "nexus", "repository", "maven"]
+    }
+  ]
+}

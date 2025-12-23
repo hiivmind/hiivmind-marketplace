@@ -1,0 +1,30 @@
+[submodule "hiivmind-corpus-data"]
+	path = hiivmind-corpus-data
+	url = https://github.com/hiivmind/hiivmind-corpus-data
+[submodule "hiivmind-corpus-claude"]
+	path = hiivmind-corpus-claude
+	url = https://github.com/hiivmind/hiivmind-corpus-claude
+[submodule "hiivmind-corpus-github"]
+	path = hiivmind-corpus-github
+	url = https://github.com/hiivmind/hiivmind-corpus-github
+[submodule "hiivmind-corpus-airtable"]
+	path = hiivmind-corpus-airtable
+	url = git@github.com:hiivmind/hiivmind-corpus-airtable.git
+[submodule "hiivmind-corpus-atproto"]
+	path = hiivmind-corpus-atproto
+	url = git@github.com:hiivmind/hiivmind-corpus-atproto.git
+[submodule "hiivmind-corpus-better-auth"]
+	path = hiivmind-corpus-better-auth
+	url = git@github.com:hiivmind/hiivmind-corpus-better-auth.git
+[submodule "hiivmind-corpus-clickhouse"]
+	path = hiivmind-corpus-clickhouse
+	url = git@github.com:hiivmind/hiivmind-corpus-clickhouse.git
+[submodule "hiivmind-corpus-expo"]
+	path = hiivmind-corpus-expo
+	url = git@github.com:hiivmind/hiivmind-corpus-expo.git
+[submodule "hiivmind-corpus-flyio"]
+	path = hiivmind-corpus-flyio
+	url = git@github.com:hiivmind/hiivmind-corpus-flyio.git
+[submodule "hiivmind-corpus-sonatype"]
+	path = hiivmind-corpus-sonatype
+	url = git@github.com:hiivmind/hiivmind-corpus-sonatype.git

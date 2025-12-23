@@ -1,0 +1,19 @@
+{
+  "name": "hiivmind-marketplace",
+  "description": "Unified marketplace for all hiivmind documentation corpus plugins - data engineering, Claude, GitHub, and domain-specific corpora",
+  "version": "1.0.0",
+  "author": {
+    "name": "hiivmind"
+  },
+  "repository": "https://github.com/hiivmind/hiivmind-marketplace",
+  "keywords": [
+    "corpus",
+    "documentation",
+    "marketplace",
+    "polars",
+    "ibis",
+    "claude",
+    "github",
+    "clickhouse"
+  ]
+}

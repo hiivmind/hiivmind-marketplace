@@ -45,6 +45,14 @@ git submodule update --init --recursive
 /plugin marketplace add hiivmind/hiivmind-marketplace
 ```
 
+> **Known Issue:** Claude Code's marketplace installation doesn't clone git submodules, leaving plugin directories empty. See [issue #17293](https://github.com/anthropics/claude-code/issues/17293) for tracking.
+>
+> **Workaround:** After adding the marketplace, manually initialize the submodules:
+> ```bash
+> cd ~/.claude/plugins/marketplaces/hiivmind-marketplace
+> git submodule update --init --recursive
+> ```
+
 ### Install individual plugins
 
 ```

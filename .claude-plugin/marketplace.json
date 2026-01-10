@@ -10,6 +10,20 @@
   },
   "plugins": [
     {
+      "name": "hiivmind-corpus",
+      "source": "./hiivmind-corpus",
+      "description": "Meta-plugin for creating documentation corpus skills - index and navigate any open source project docs",
+      "version": "1.0.0",
+      "keywords": [
+        "documentation",
+        "corpus",
+        "meta-plugin",
+        "skills",
+        "navigation",
+        "indexing"
+      ]
+    },
+    {
       "name": "hiivmind-corpus-airtable",
       "source": "./hiivmind-corpus-airtable",
       "description": "Airtable Web API documentation corpus - comprehensive reference for bases, tables, records, webhooks, and enterprise features",
@@ -221,6 +235,28 @@
         "infrastructure",
         "iac",
         "platform"
+      ]
+    },
+    {
+      "name": "hiivmind-pulse-gh",
+      "source": "./hiivmind-pulse-gh",
+      "description": "GitHub workspace initialization and API documentation corpus. Run init once, then use gh CLI directly with routing guide and corpus for GraphQL/REST operations.",
+      "version": "4.0.0",
+      "keywords": [
+        "github",
+        "graphql",
+        "rest-api",
+        "projects-v2",
+        "milestones",
+        "issues",
+        "pull-requests",
+        "actions",
+        "workflows",
+        "branch-protection",
+        "rulesets",
+        "releases",
+        "gh-cli",
+        "workspace-init"
       ]
     }
   ]

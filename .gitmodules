@@ -54,3 +54,11 @@
 	path = hiivmind-corpus-stakpak
 	url = git@github.com:hiivmind/hiivmind-corpus-stakpak.git
 	branch = main
+[submodule "hiivmind-corpus"]
+	path = hiivmind-corpus
+	url = git@github.com:hiivmind/hiivmind-corpus.git
+	branch = main
+[submodule "hiivmind-pulse-gh"]
+	path = hiivmind-pulse-gh
+	url = git@github.com:hiivmind/hiivmind-pulse-gh.git
+	branch = main

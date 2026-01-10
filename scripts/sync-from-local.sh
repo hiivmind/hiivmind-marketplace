@@ -11,8 +11,11 @@ cd "$MARKETPLACE_DIR"
 # Get current submodules
 current_submodules=$(git config --file .gitmodules --get-regexp path | awk '{print $2}' || true)
 
-# Find all corpus repos with remotes
-for dir in "$LOCAL_CORPUS_DIR"/hiivmind-corpus-*/; do
+# Additional non-corpus repos to track
+ADDITIONAL_REPOS="hiivmind-corpus hiivmind-pulse-gh"
+
+# Find all hiivmind repos with remotes (corpus-* pattern + additional repos)
+for dir in "$LOCAL_CORPUS_DIR"/hiivmind-corpus-*/ $(for r in $ADDITIONAL_REPOS; do echo "$LOCAL_CORPUS_DIR/$r"; done); do
   [ -d "$dir" ] || continue
 
   name=$(basename "$dir")
@@ -51,7 +54,7 @@ echo "Regenerating marketplace.json..."
 
 # Build plugins array from all submodules
 plugins_json=$(
-  for subdir in hiivmind-corpus-*/; do
+  for subdir in hiivmind-*/; do
     [ -d "$subdir" ] || continue
     plugin_json="$subdir/.claude-plugin/plugin.json"
     [ -f "$plugin_json" ] || continue

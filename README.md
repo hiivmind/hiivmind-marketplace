@@ -2,7 +2,7 @@
 
 Unified marketplace for all hiivmind documentation corpus plugins.
 
-## Available Plugins (14)
+## Available Plugins (16)
 
 ### Data Engineering
 - **hiivmind-corpus-polars** - Polars dataframe library

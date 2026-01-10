@@ -149,6 +149,24 @@
       ]
     },
     {
+      "name": "hiivmind-corpus-frictionless",
+      "source": "./hiivmind-corpus-frictionless",
+      "description": "Frictionless Framework documentation corpus - data validation, extraction, transformation, schemas, resources, packages",
+      "version": "1.0.0",
+      "keywords": [
+        "corpus",
+        "documentation",
+        "frictionless",
+        "data",
+        "schema",
+        "resource",
+        "package",
+        "validate",
+        "transform",
+        "extract"
+      ]
+    },
+    {
       "name": "hiivmind-corpus-github",
       "source": "./hiivmind-corpus-github",
       "description": "Documentation corpus collection for GitHub",

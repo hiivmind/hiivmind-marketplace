@@ -10,95 +10,200 @@
   },
   "plugins": [
     {
-      "name": "hiivmind-corpus-polars",
-      "source": "./hiivmind-corpus-data/hiivmind-corpus-polars",
-      "description": "Always-current Polars documentation with intelligent navigation",
-      "version": "1.0.0",
-      "keywords": ["polars", "dataframe", "python", "rust"]
-    },
-    {
-      "name": "hiivmind-corpus-ibis",
-      "source": "./hiivmind-corpus-data/hiivmind-corpus-ibis",
-      "description": "Always-current Ibis documentation - portable dataframe expressions",
-      "version": "1.0.0",
-      "keywords": ["ibis", "dataframe", "sql", "duckdb"]
-    },
-    {
-      "name": "hiivmind-corpus-narwhals",
-      "source": "./hiivmind-corpus-data/hiivmind-corpus-narwhals",
-      "description": "Always-current Narwhals documentation - dataframe-agnostic code",
-      "version": "1.0.0",
-      "keywords": ["narwhals", "dataframe", "polars", "pandas"]
-    },
-    {
-      "name": "hiivmind-corpus-substrait",
-      "source": "./hiivmind-corpus-data/hiivmind-corpus-substrait",
-      "description": "Always-current Substrait documentation - cross-language query plans",
-      "version": "1.0.0",
-      "keywords": ["substrait", "query-plan", "sql", "arrow"]
-    },
-    {
-      "name": "hiivmind-corpus-claude-agent-sdk",
-      "source": "./hiivmind-corpus-claude/hiivmind-corpus-claude-agent-sdk",
-      "description": "Always-current Claude Agent SDK documentation",
-      "version": "1.0.0",
-      "keywords": ["claude", "agent", "sdk", "anthropic"]
-    },
-    {
-      "name": "hiivmind-corpus-github-docs",
-      "source": "./hiivmind-corpus-github/hiivmind-corpus-github-docs",
-      "description": "Always-current GitHub documentation - Actions, Copilot, REST API, GraphQL",
-      "version": "1.0.0",
-      "keywords": ["github", "actions", "copilot", "graphql"]
-    },
-    {
       "name": "hiivmind-corpus-airtable",
       "source": "./hiivmind-corpus-airtable",
-      "description": "Always-current Airtable documentation",
+      "description": "Airtable Web API documentation corpus - comprehensive reference for bases, tables, records, webhooks, and enterprise features",
       "version": "1.0.0",
-      "keywords": ["airtable", "database", "api"]
+      "keywords": [
+        "corpus",
+        "documentation",
+        "airtable",
+        "api",
+        "base",
+        "table",
+        "record",
+        "field"
+      ]
     },
     {
       "name": "hiivmind-corpus-atproto",
       "source": "./hiivmind-corpus-atproto",
-      "description": "Always-current AT Protocol documentation - Bluesky decentralized social",
+      "description": "AT Protocol documentation corpus - Bluesky's federated social networking protocol",
       "version": "1.0.0",
-      "keywords": ["atproto", "bluesky", "decentralized", "social"]
+      "keywords": [
+        "corpus",
+        "documentation",
+        "atproto",
+        "bluesky",
+        "federated",
+        "social",
+        "did",
+        "lexicon"
+      ]
     },
     {
       "name": "hiivmind-corpus-better-auth",
       "source": "./hiivmind-corpus-better-auth",
-      "description": "Always-current Better Auth documentation",
+      "description": "Better Auth documentation corpus - authentication library for modern web applications with built-in OAuth, 2FA, passkeys, and session management",
       "version": "1.0.0",
-      "keywords": ["better-auth", "authentication", "auth"]
+      "keywords": [
+        "corpus",
+        "documentation",
+        "better-auth",
+        "authentication",
+        "auth",
+        "session",
+        "oauth",
+        "2fa",
+        "passkey",
+        "social-login"
+      ]
+    },
+    {
+      "name": "hiivmind-corpus-claude",
+      "source": "./hiivmind-corpus-claude",
+      "description": "Collection of always-current documentation navigation plugins for claude",
+      "version": "1.0.0",
+      "keywords": [
+        "corpus",
+        "documentation",
+        "claude",
+        "agent-sdk",
+        "anthropic",
+        "ai",
+        "sdk"
+      ]
     },
     {
       "name": "hiivmind-corpus-clickhouse",
       "source": "./hiivmind-corpus-clickhouse",
-      "description": "Always-current ClickHouse documentation - OLAP database",
+      "description": "ClickHouse documentation corpus - real-time analytics database, SQL reference, MergeTree engines, integrations, and cloud features",
       "version": "1.0.0",
-      "keywords": ["clickhouse", "olap", "database", "analytics"]
+      "keywords": [
+        "corpus",
+        "documentation",
+        "clickhouse",
+        "olap",
+        "analytical",
+        "database",
+        "sql"
+      ]
+    },
+    {
+      "name": "hiivmind-corpus-data",
+      "source": "./hiivmind-corpus-data",
+      "description": "Collection of always-current documentation navigation plugins for popular open source projects",
+      "version": "1.0.0",
+      "keywords": [
+        "documentation",
+        "navigation",
+        "clickhouse",
+        "polars",
+        "github"
+      ]
     },
     {
       "name": "hiivmind-corpus-expo",
       "source": "./hiivmind-corpus-expo",
-      "description": "Always-current Expo documentation - React Native development",
+      "description": "Expo documentation corpus for React Native development",
       "version": "1.0.0",
-      "keywords": ["expo", "react-native", "mobile", "ios", "android"]
+      "keywords": [
+        "corpus",
+        "documentation",
+        "expo",
+        "react-native",
+        "mobile",
+        "documentation"
+      ]
+    },
+    {
+      "name": "hiivmind-corpus-fastmail",
+      "source": "./hiivmind-corpus-fastmail",
+      "description": "Fastmail and JMAP protocol documentation corpus with intelligent navigation",
+      "version": "1.0.0",
+      "keywords": [
+        "corpus",
+        "documentation",
+        "fastmail",
+        "jmap",
+        "email",
+        "api",
+        "mail-server",
+        "email-automation"
+      ]
     },
     {
       "name": "hiivmind-corpus-flyio",
       "source": "./hiivmind-corpus-flyio",
-      "description": "Always-current Fly.io documentation - edge deployment platform",
+      "description": "Fly.io platform documentation - deployment, apps, machines, databases, networking, and edge services",
       "version": "1.0.0",
-      "keywords": ["flyio", "deployment", "edge", "containers"]
+      "keywords": [
+        "corpus",
+        "documentation",
+        "flyio",
+        "fly.io",
+        "deployment",
+        "hosting",
+        "edge",
+        "cloud"
+      ]
+    },
+    {
+      "name": "hiivmind-corpus-github",
+      "source": "./hiivmind-corpus-github",
+      "description": "Documentation corpus collection for GitHub",
+      "version": "1.0.0",
+      "keywords": []
+    },
+    {
+      "name": "hiivmind-corpus-python-packaging",
+      "source": "./hiivmind-corpus-python-packaging",
+      "description": "Documentation corpus for Python packaging tools: rye, hatch, uv, just, ruff, and poetry",
+      "version": "1.0.0",
+      "keywords": [
+        "corpus",
+        "documentation",
+        "python",
+        "packaging",
+        "rye",
+        "hatch",
+        "uv",
+        "ruff",
+        "poetry",
+        "just"
+      ]
     },
     {
       "name": "hiivmind-corpus-sonatype",
       "source": "./hiivmind-corpus-sonatype",
-      "description": "Always-current Sonatype Nexus documentation",
+      "description": "Sonatype Nexus Repository and Maven Central documentation corpus with intelligent navigation",
       "version": "1.0.0",
-      "keywords": ["sonatype", "nexus", "repository", "maven"]
+      "keywords": [
+        "corpus",
+        "documentation",
+        "sonatype",
+        "nexus",
+        "repository",
+        "maven",
+        "artifact",
+        "central",
+        "ossrh",
+        "nxrm"
+      ]
+    },
+    {
+      "name": "hiivmind-corpus-stakpak",
+      "source": "./hiivmind-corpus-stakpak",
+      "description": "Stakpak documentation corpus - infrastructure-as-code platform documentation with intelligent navigation",
+      "version": "1.0.0",
+      "keywords": [
+        "corpus",
+        "documentation",
+        "stakpak",
+        "infrastructure",
+        "iac",
+        "platform"
+      ]
     }
   ]
 }

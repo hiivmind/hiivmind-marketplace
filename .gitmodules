@@ -28,3 +28,15 @@
 [submodule "hiivmind-corpus-sonatype"]
 	path = hiivmind-corpus-sonatype
 	url = git@github.com:hiivmind/hiivmind-corpus-sonatype.git
+[submodule "hiivmind-corpus-fastmail"]
+	path = hiivmind-corpus-fastmail
+	url = git@github.com:hiivmind/hiivmind-corpus-fastmail.git
+[submodule "hiivmind-corpus-frictionless"]
+	path = hiivmind-corpus-frictionless
+	url = git@github.com:hiivmind/hiivmind-corpus-frictionless.git
+[submodule "hiivmind-corpus-python-packaging"]
+	path = hiivmind-corpus-python-packaging
+	url = git@github.com:hiivmind/hiivmind-corpus-python-packaging.git
+[submodule "hiivmind-corpus-stakpak"]
+	path = hiivmind-corpus-stakpak
+	url = git@github.com:hiivmind/hiivmind-corpus-stakpak.git

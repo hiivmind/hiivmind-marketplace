@@ -32,6 +32,7 @@ for dir in "$LOCAL_CORPUS_DIR"/hiivmind-corpus-*/; do
   else
     echo "➕ Adding $name from $remote"
     git submodule add "$remote" "$name"
+    git config -f .gitmodules submodule."$name".branch main
   fi
 done
 

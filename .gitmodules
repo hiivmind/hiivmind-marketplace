@@ -1,42 +1,56 @@
 [submodule "hiivmind-corpus-data"]
 	path = hiivmind-corpus-data
 	url = https://github.com/hiivmind/hiivmind-corpus-data
+	branch = main
 [submodule "hiivmind-corpus-claude"]
 	path = hiivmind-corpus-claude
 	url = https://github.com/hiivmind/hiivmind-corpus-claude
+	branch = main
 [submodule "hiivmind-corpus-github"]
 	path = hiivmind-corpus-github
 	url = https://github.com/hiivmind/hiivmind-corpus-github
+	branch = main
 [submodule "hiivmind-corpus-airtable"]
 	path = hiivmind-corpus-airtable
 	url = git@github.com:hiivmind/hiivmind-corpus-airtable.git
+	branch = main
 [submodule "hiivmind-corpus-atproto"]
 	path = hiivmind-corpus-atproto
 	url = git@github.com:hiivmind/hiivmind-corpus-atproto.git
+	branch = main
 [submodule "hiivmind-corpus-better-auth"]
 	path = hiivmind-corpus-better-auth
 	url = git@github.com:hiivmind/hiivmind-corpus-better-auth.git
+	branch = main
 [submodule "hiivmind-corpus-clickhouse"]
 	path = hiivmind-corpus-clickhouse
 	url = git@github.com:hiivmind/hiivmind-corpus-clickhouse.git
+	branch = main
 [submodule "hiivmind-corpus-expo"]
 	path = hiivmind-corpus-expo
 	url = git@github.com:hiivmind/hiivmind-corpus-expo.git
+	branch = main
 [submodule "hiivmind-corpus-flyio"]
 	path = hiivmind-corpus-flyio
 	url = git@github.com:hiivmind/hiivmind-corpus-flyio.git
+	branch = main
 [submodule "hiivmind-corpus-sonatype"]
 	path = hiivmind-corpus-sonatype
 	url = git@github.com:hiivmind/hiivmind-corpus-sonatype.git
+	branch = main
 [submodule "hiivmind-corpus-fastmail"]
 	path = hiivmind-corpus-fastmail
 	url = git@github.com:hiivmind/hiivmind-corpus-fastmail.git
+	branch = main
 [submodule "hiivmind-corpus-frictionless"]
 	path = hiivmind-corpus-frictionless
 	url = git@github.com:hiivmind/hiivmind-corpus-frictionless.git
+	branch = main
 [submodule "hiivmind-corpus-python-packaging"]
 	path = hiivmind-corpus-python-packaging
 	url = git@github.com:hiivmind/hiivmind-corpus-python-packaging.git
+	branch = main
 [submodule "hiivmind-corpus-stakpak"]
 	path = hiivmind-corpus-stakpak
 	url = git@github.com:hiivmind/hiivmind-corpus-stakpak.git
+	branch = main

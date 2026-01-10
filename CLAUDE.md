@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Repository Purpose
 
-This is a **meta-marketplace** that aggregates all hiivmind documentation corpus plugins via git submodules. It provides a unified installation point for 13 corpus plugins spanning data engineering, developer tools, and domain-specific documentation.
+This is a **meta-marketplace** that aggregates all hiivmind documentation corpus plugins via git submodules. It provides a unified installation point for 14 corpus plugins spanning data engineering, developer tools, and domain-specific documentation.
 
 ## Architecture
 
@@ -12,7 +12,9 @@ This is a **meta-marketplace** that aggregates all hiivmind documentation corpus
 hiivmind-marketplace/
 ├── .claude-plugin/
 │   ├── plugin.json         # Plugin metadata
-│   └── marketplace.json    # Lists all 13 plugins with relative paths
+│   └── marketplace.json    # Lists all plugins with relative paths
+├── scripts/
+│   └── sync-from-local.sh  # Automated sync with local corpus repos
 ├── hiivmind-corpus-data/           # Submodule (container): polars, ibis, narwhals, substrait
 ├── hiivmind-corpus-claude/         # Submodule (container): claude-agent-sdk
 ├── hiivmind-corpus-github/         # Submodule (container): github-docs
@@ -21,8 +23,12 @@ hiivmind-marketplace/
 ├── hiivmind-corpus-better-auth/    # Submodule (standalone)
 ├── hiivmind-corpus-clickhouse/     # Submodule (standalone)
 ├── hiivmind-corpus-expo/           # Submodule (standalone)
+├── hiivmind-corpus-fastmail/       # Submodule (standalone)
 ├── hiivmind-corpus-flyio/          # Submodule (standalone)
-└── hiivmind-corpus-sonatype/       # Submodule (standalone)
+├── hiivmind-corpus-frictionless/   # Submodule (standalone)
+├── hiivmind-corpus-python-packaging/ # Submodule (standalone)
+├── hiivmind-corpus-sonatype/       # Submodule (standalone)
+└── hiivmind-corpus-stakpak/        # Submodule (standalone)
 ```
 
 **Container vs Standalone**: Container submodules (data, claude, github) host multiple plugins internally. Standalone submodules are single corpus plugins.
@@ -56,18 +62,37 @@ git push
 | File | Purpose |
 |------|---------|
 | `.claude-plugin/marketplace.json` | Plugin registry - maps plugin names to submodule paths |
-| `.gitmodules` | Submodule URL definitions |
+| `.gitmodules` | Submodule URL and branch definitions |
+| `scripts/sync-from-local.sh` | Automated sync with local corpus repos |
 
-## Adding a New Corpus Plugin
+## Sync Script
 
-1. Add as submodule:
-   ```bash
-   git submodule add https://github.com/hiivmind/hiivmind-corpus-<name>
-   ```
+The `scripts/sync-from-local.sh` script automates marketplace synchronization with local corpus repositories.
 
-2. Update `.claude-plugin/marketplace.json` with new plugin entry
+### Usage
 
-3. Update `README.md` plugin count and listing
+```bash
+# Sync from default location (/home/nathanielramm/git/hiivmind)
+./scripts/sync-from-local.sh
+
+# Sync from custom location
+./scripts/sync-from-local.sh /path/to/hiivmind
+```
+
+### What It Does
+
+1. Scans local `hiivmind-corpus-*` directories
+2. Adds new repos as submodules (skips unpublished repos without remotes)
+3. Sets `branch = main` for new submodules
+4. Updates all submodules to latest commits
+5. Regenerates `marketplace.json` from submodule plugin.json files
+6. Updates README.md plugin count
+
+### Requirements for Discovery
+
+A corpus repo is added to the marketplace if it has:
+- A git remote (published to GitHub)
+- A `.claude-plugin/plugin.json` file
 
 ## Marketplace Limitation
 
